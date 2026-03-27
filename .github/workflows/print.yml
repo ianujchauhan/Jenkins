@@ -1,0 +1,13 @@
+name: Print Message
+on:
+  push:
+   branches:
+    - main
+
+jobs:
+ say-hi:
+  runs-on: ubuntu-latest
+  
+  steps:
+   - name: print a Msg
+     run: echo "Hello, Hi I am a boy!" 
